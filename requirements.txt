@@ -1,0 +1,39 @@
+# Core web API
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+
+# Data ingestion & HTTP
+httpx>=0.27.0
+python-dotenv>=1.0.1
+
+# Data processing & modeling
+pandas>=2.2.2
+numpy>=1.26.0
+scikit-learn>=1.5.0
+pyarrow>=16.0.0
+
+# Serialization & validation
+pydantic>=2.7.0
+orjson>=3.10.0
+
+# Database & migrations (PostgreSQL)
+SQLAlchemy[asyncio]>=2.0.30
+asyncpg>=0.29.0
+alembic>=1.13.0
+
+# Mapping / GeoJSON utilities (lightweight)
+geojson>=3.1.0
+
+# Optional messaging backends (uncomment if you want queues)
+# aiokafka>=0.10.0       # Kafka (async)
+# pika>=1.3.2           # RabbitMQ (sync)
+
+# Logging
+loguru>=0.7.2
+
+# ---- Recommended dev tools (optional; comment out or split to requirements-dev.txt) ----
+# black>=24.3.0
+# ruff>=0.5.0
+# mypy>=1.10.0
+# pytest>=8.0.0
+# pytest-asyncio>=0.23.0
